@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-label="Hotel cancellation rates: 12.9 percent at 0 to 14 days; 50.7 percent at 91 days or more">
+<rect width="760" height="300" rx="14" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#14233b">
+<text x="30" y="43" font-size="25" font-weight="700">Hotel cancellations by booking lead time</text>
+<text x="30" y="70" font-size="15">Share canceled within each group · two hotels · 2015–2017 arrivals</text>
+<text x="30" y="126" font-size="17" font-weight="700">0–14 days</text><text x="30" y="148" font-size="13">26,772 bookings</text>
+<text x="30" y="198" font-size="17" font-weight="700">91+ days</text><text x="30" y="220" font-size="13">51,131 bookings</text>
+<rect x="185" y="109" width="103.2" height="40" rx="4" fill="#237087"/>
+<rect x="185" y="181" width="405.6" height="40" rx="4" fill="#174299"/>
+<text x="300" y="135" font-size="18" font-weight="700">12.9%</text>
+<text x="603" y="207" font-size="18" font-weight="700">50.7%</text>
+<text x="30" y="263" font-size="13">Source: Hotel_bookings.csv. The 15–90 day group is not shown.</text>
+<text x="30" y="282" font-size="13">Observed association; this comparison does not establish causation.</text>
+</g></svg>
