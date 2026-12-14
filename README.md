@@ -11,6 +11,19 @@ An in-depth exploratory data analysis and revenue management study conducted on 
 
 ---
 
+## Key finding: Longer lead times had higher cancellation rates
+
+![Bar chart comparing hotel booking cancellation rates: 12.9% for 0–14 days versus 50.7% for 91+ days](hotel-cancellation-by-lead-time.svg)
+
+| Days booked in advance | Canceled | Total bookings | Cancellation rate |
+| --- | ---: | ---: | ---: |
+| 0–14 days | 3,448 | 26,772 | 12.9% |
+| 91+ days | 25,898 | 51,131 | 50.7% |
+
+Rates are calculated from the original [booking records](Hotel_bookings.csv) as canceled bookings divided by all bookings in each selected lead-time group. Bookings made 15–90 days ahead are not shown. The difference is **37.8 percentage points** and is observational, not causal. A follow-up would compare rates within hotel type, season, and booking channel before testing reminders or deposit changes.
+
+[Open the analysis notebook](Hotel_Booking_Analysis.ipynb)
+
 ## 📌 Table of Contents
 - [Executive Summary](#-executive-summary)
 - [Dataset Overview](#-dataset-overview)
@@ -58,7 +71,7 @@ This project analyzes the 119,390 reservation records in `Hotel_bookings.csv` to
 ---
 
 ## ⚠️ Cancellation Risk Analysis
-- **Lead Time Correlation:** Bookings placed over 90 days in advance exhibit substantially higher cancellation rates than bookings made within a 14-day window.
+- **Lead time and cancellations:** See the group counts and rates above. This compares cancellation risk within each lead-time group, not the distribution of lead times among canceled bookings.
 - **Deposit Policy Impact:** Non-refundable deposit requirements were historically concentrated in high-risk segments; however, flexible cancellation policies paired with automated confirmation reminders mitigate no-show losses.
 
 ---
